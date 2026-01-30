@@ -1,10 +1,4 @@
-httips concurrency: 
-This is a basic workflow to help you get started with Actions
-
-name: CI the book of integration 
-
-
-# Controls https://docs.github.com/en/desktop/adding-and-cloning-repositories/adding-a-repository-from-your-local-computer-to-github-desktopwhen the workflow will run
+tories/adding-a-repository-from-your-local-computer-to-github-desktopwhen the workflow will run
 on:
   # Triggers the workflow on push or pull request events but only for the "main" branch
   push: push:
